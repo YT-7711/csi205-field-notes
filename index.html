@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student portfolio for networking and distributed computing coursework at Xi’an Jiaotong-Liverpool University.">
+  <meta name="theme-color" content="#f6f0e4">
+  <title>Computing Field Notes</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="#main">
+      <span class="gate-mark" aria-hidden="true"></span>
+      <span>Computing Field Notes</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Coursework</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="introduction">
+        <p class="course">CSI205TC</p>
+        <h1 id="page-title">Networking &amp; distributed computing</h1>
+        <div class="overview">
+          <p>I’m a student at Xi’an Jiaotong-Liverpool University. These are my coursework experiments in how applications send data, process it, and use it to make predictions.</p>
+          <a class="section-link" href="#work">Explore coursework</a>
+        </div>
+      </div>
+      <img class="blossom-branch" src="./assets/blossom-branch.webp" width="840" height="420" alt="">
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Coursework</h2>
+      <div class="work-list">
+        <article class="entry">
+          <p class="topic">Sockets &amp; packets</p>
+          <div>
+            <h3>Streaming video across a network</h3>
+            <p>Send JPEG video frames over TCP and UDP. Use packet traces and frame arrival measurements to compare how the two transports behave.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="topic">Distributed processing</p>
+          <div>
+            <h3>Counting words with MapReduce</h3>
+            <p>Implement a Python word counter, then run the same counting task with Hadoop MapReduce and Apache Spark to examine their execution models.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="topic">Machine learning</p>
+          <div>
+            <h3>Classifying wine cultivars with Spark</h3>
+            <p>Train a Spark MLlib classifier on chemical measurements from the UCI Wine dataset and evaluate predictions on held-out records.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About this site</h2>
+      <p>This is my CSI205TC personal webpage. I’m also using the site itself as a target for the coursework experiment on name resolution, latency, network paths, and HTTPS.</p>
+      <img class="pavilion" src="./assets/garden-pavilion.webp" width="480" height="320" loading="lazy" alt="">
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>Computing Field Notes</span>
+    <span>Xi’an Jiaotong-Liverpool University</span>
+  </footer>
+</body>
+</html>
